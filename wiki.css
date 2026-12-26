@@ -1,7 +1,7 @@
 /* Cristal & Pierre Ancienne, comme dans le jeu. Les cadres (--s-…) sont taillés par le jeu et rangés dans pierre.css. */
 @font-face { font-family: Noctilume; font-weight: 500; src: url("noctilume-500.ttf"); font-display: swap; }
 @font-face { font-family: Noctilume; font-weight: 700; src: url("noctilume-700.ttf"); font-display: swap; }
-:root { --ink: #07050f; --moon: #7be9ff; --gold: #ffd27a; --text: #efeaff; --soft: #c0b6e2; --slab: #0d0922d9; --hue: #7be9ff; --title: Noctilume, ui-rounded, system-ui, sans-serif; --edge: max(16px, calc((100vw - 1180px) / 2)); }
+:root { --ink: #07050f; --moon: #7be9ff; --gold: #ffd27a; --text: #efeaff; --soft: #c0b6e2; --slab: #0d0922d9; --hue: #7be9ff; --title: Noctilume, ui-rounded, system-ui, sans-serif; --edge: max(16px, calc((100vw - 1180px) / 2), env(safe-area-inset-left), env(safe-area-inset-right)); }
 * { box-sizing: border-box; }
 html { background: #07050f; scrollbar-color: #4a3d7d #0b0818; }
 body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; color: var(--text); font: 16px/1.55 ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif;
